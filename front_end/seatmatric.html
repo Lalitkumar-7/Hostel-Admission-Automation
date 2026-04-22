@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Table Example with Common Colored Boxes</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <style>
+    th, td {
+      padding: 8px;
+      text-align: left;
+    }
+    .page-header {
+      background-color: red;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    .box {
+      width: 30px;
+      height: 30px;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .sc {
+      background-color: #FFC107;
+    }
+
+    .obc {
+      background-color: #17A2B8;
+    }
+
+    .st {
+      background-color: #28A745;
+    }
+
+    .open {
+      background-color: #DC3545;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-header">
+    <h1>Seat Matric</h1>
+  </div>
+     
+  <div class="container">
+    <table class="table table-bordered">
+      <thead class="thead-light">
+        <tr>
+          <th>DEPARTMENT</th>
+          <th>SC</th>
+          <th>OBC</th>
+          <th>ST</th>
+          <th>OPEN</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>COMPUTER</td>
+          <td rowspan="4">
+            <span class="box sc">35%</span>
+          </td>
+          <td rowspan="4">
+            <span class="box obc">20%</span>
+          </td>
+          <td rowspan="4">
+            <span class="box st">20%</span>
+          </td>
+          <td rowspan="4">
+            <span class="box open">25%</span>
+          </td>
+        </tr>
+        <tr>
+          <td>MECHANICAL</td>
+        </tr>
+        <tr>
+          <td>ELECTRICAL</td>
+        </tr>
+        <tr>
+          <td>CIVIL</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+h1 {
+    border-bottom: 1px solid black;
+    }
+  
+    ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      width: 200px;
+      background-color: #f1f1f1;
+      border-right: 1px solid black;
+      height: 100dvh;
+  
+    }
+    .textsiz {
+      font-size: 18px;
+    }
+
+    li a {
+      display: block;
+      color: #000;  
+      padding: 8px 16px;
+      text-decoration: none;
+    }
+  
+    /* Change the link color on hover */
+    li a:hover {
+      background-color: #555;
+      color: white;
+    }
+  
+    h1 {
+      text-align: center;
+    }
+  
+    img {
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  
+    h1 {
+      border-bottom: 1px solid black;
+    }
+  
+    ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      width: 200px;
+      background-color: #cadcca;
+      border-right: 1px solid black;
+      height: 100dvh;
+  
+    }
+  
+    li a {
+      display: block;
+      color: #280606;
+      padding: 8px 16px;
+      text-decoration: none;
+    }
+  
+    /* Change the link color on hover */
+    li a:hover {
+      background-color: #21c05b;
+      color: white;
+    }
+  
+    h1 {
+      text-align: center;
+      color: red;
+    }
+  
+    img {
+    
+      width:25%;
+      padding: 0 10px;
+    }
+    h3{      
+      color: red;
+      font-weight: bold;
+      font-size: 30px;
+      margin-bottom: 10px;
+      text-align: left;
+      margin-top: 10px;
+      text-align: center;
+
+    }
+    .flex-container{
+      display: flex;
+      width: 40rem;
+    }
+
+    .rc{
+      margin: auto 0;
+    }
+
+    hr{
+      margin-bottom: 1px;
+    }
+    img:hover {
+      transform: scaleX(-1);
+      
+    }

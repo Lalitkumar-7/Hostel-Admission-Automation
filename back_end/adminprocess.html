@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+  <title>Admin Page</title>
+</head>
+
+<body>
+  <div class="container">
+    <h1 class="mt-5">Welcome Admin</h1>
+    <hr>
+
+    <div class="row mt-4">
+      <div class="col-md-6">
+        <button class="btn btn-primary" id="viewDataBtn">View Student Data</button>
+      </div>
+      <div class="col-md-6">
+        <button class="btn btn-danger" id="hideDataBtn">Hide Data</button>
+      </div>
+    </div>
+
+    <div class="mt-4" id="dataContainer">
+      <!-- Student data will be displayed here -->
+    </div>
+  </div>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script>
+    $(document).ready(function() {
+      // View Student Data button click event
+      $('#viewDataBtn').click(function() {
+        $.ajax({
+          url: 'fetch_data.php', // Replace with the file to fetch student data from the database
+          method: 'GET',
+          success: function(response) {
+            $('#dataContainer').html(response); // Display fetched data in the dataContainer div
+          }
+        });
+      });
+
+      // Hide Data button click event
+      $('#hideDataBtn').click(function() {
+        $('#dataContainer').empty(); // Remove the displayed student data
+      });
+    });
+  </script>
+</body>
+
+</html>

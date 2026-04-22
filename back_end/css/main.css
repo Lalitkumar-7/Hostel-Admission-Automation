@@ -1,0 +1,17 @@
+
+
+body {
+  background-color:#EEDD82;
+  font-family: 'Poppins';font-size: 22px;
+  }
+
+
+.bg-gra-02 {
+  background: -webkit-gradient(linear, left bottom, right top, from(#fc2c77), to(#6c4079));
+  background: -webkit-linear-gradient(bottom left, #fc2c77 0%, #6c4079 100%);
+  background: -moz-linear-gradient(bottom left, #fc2c77 0%, #6c4079 100%);
+  background: -o-linear-gradient(bottom left, #fc2c77 0%, #6c4079 100%);
+  background: linear-gradient(135deg, white, lightgreen, darkblue);
+}
+
+ 
